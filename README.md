@@ -31,3 +31,63 @@ Creates a virtual joystick device
 Receives axis updates from Python
 
 Makes pedals visible in joy.cpl and in games
+
+🧠 Why This Project Exists
+
+Older pedal sets often:
+
+Require proprietary wheelbases
+
+Use simple potentiometers internally
+
+Cannot function as standalone USB devices
+
+This project demonstrates that:
+
+You don’t need a HID-capable microcontroller
+
+Serial communication + software bridging is enough
+
+Old hardware can be repurposed instead of discarded
+
+It’s a practical example of combining:
+
+Embedded programming (Arduino)
+
+PC-side scripting (Python + pyvjoy)
+
+Virtual device drivers (vJoy)
+
+⚙️ Features
+
+Works with Arduino Uno (no native USB HID support required)
+
+Adjustable low and high deadzones
+
+Full 0–100% pedal scaling
+
+Optional smoothing to eliminate flicker
+
+Compatible with Windows games supporting joystick input
+
+🖥️ Requirements
+
+Arduino Uno (or similar non-HID board)
+
+Python 3
+
+pyserial
+
+pyvjoy
+
+vJoy driver (Windows)
+
+🎮 Use Case
+
+Originally built to:
+
+Reuse old Nitro racing pedals
+
+Integrate them into a custom DIY force feedback wheel
+
+Use them in Assetto Corsa
